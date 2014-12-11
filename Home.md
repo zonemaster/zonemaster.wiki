@@ -1,1 +1,1 @@
-Welcome to the new-dnscheck wiki!
+Welcome to the Zonemaster wiki!
