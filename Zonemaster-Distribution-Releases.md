@@ -1,3 +1,12 @@
+# Zonemaster Distribution 2015.01
+| Module | Version | SHA1 Checksum |
+|--------|---------|----------|
+| [zonemaster-engine](https://github.com/dotse/zonemaster-engine/archive/v1.0.3.tar.gz) | 1.0.3 | 2d740f59451060d8bbee494f1a6d225c671b6053 |
+| [zonemaster-cli](https://github.com/dotse/zonemaster-cli/archive/v1.0.1.tar.gz) | 1.0.1 | ee5ac75372bece01d732a7cf88951f7ce49ff9b3 |
+| [zonemaster-backend](https://github.com/dotse/zonemaster-backend/archive/v1.0.2.tar.gz) | 1.0.2 | 4d5dd0a145f10db7a2f931657cdada587d375265 |
+| [zonemaster-gui](https://github.com/dotse/zonemaster-gui/archive/v1.0.2.tar.gz) | 1.0.2 | 05fd644ea51efca6f387b8223ab4e2c1178c2a3a |
+
+
 # Zonemaster Distribution 2014.12
 
 | Module | Version | SHA1 Checksum |
