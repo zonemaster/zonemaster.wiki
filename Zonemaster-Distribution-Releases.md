@@ -4,7 +4,7 @@
 | [zonemaster-engine](https://github.com/dotse/zonemaster-engine/archive/v1.0.4.tar.gz) | 1.0.4 | 359ffe7749e6fb65c584c85b33284a6f34fc9eef |
 | [zonemaster-cli](https://github.com/dotse/zonemaster-cli/archive/v1.0.2.tar.gz) | 1.0.2 | ee5ac75372bece01d732a7cf88951f7ce49ff9b3 |
 | [zonemaster-backend](https://github.com/dotse/zonemaster-backend/archive/v1.0.3.tar.gz) | 1.0.3 | f2a3f5a3e24e6409db679ed33564edc70222edd3 |
-| [zonemaster-gui](https://github.com/dotse/zonemaster-gui/archive/v1.0.3.tar.gz) | 1.0.2 | 2849a095fe928f1caba68a46ff037f587c2eed72 |
+| [zonemaster-gui](https://github.com/dotse/zonemaster-gui/archive/v1.0.3.tar.gz) | 1.0.3 | 2849a095fe928f1caba68a46ff037f587c2eed72 |
 
 
 # Zonemaster Distribution 2015.01
