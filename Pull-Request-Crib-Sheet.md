@@ -4,7 +4,7 @@
 
 3. Add a remote for the main repository (from now on called "upstream") like this:
     
-    `git remote add upstream git@github.com:dotse/zonemaster.git`
+    `git remote add upstream git@github.com:zonemaster/zonemaster.git`
 
 4. From now on, you can fetch new changes from the upstream repository like this:
     
